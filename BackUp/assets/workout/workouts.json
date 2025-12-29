@@ -1,0 +1,280 @@
+{
+  "workouts": [
+    {
+      "date": "2025-12-21",
+      "type": "adjective",
+      "topic": "CALM (calmo / sem pressa)",
+      "items": [
+        { "en": "I feel calm today.", "pt": "Eu me sinto calmo hoje.", "focus_en": "calm", "focus_pt": "calmo", "audio": "2025-12-21-calm-01.mp3" },
+        { "en": "I stay calm under pressure.", "pt": "Eu fico calmo sob pressão.", "focus_en": "calm", "focus_pt": "calmo", "audio": "2025-12-21-calm-02.mp3" },
+        { "en": "She is calm in meetings.", "pt": "Ela é calma em reuniões.", "focus_en": "calm", "focus_pt": "calma", "audio": "2025-12-21-calm-03.mp3" },
+        { "en": "He looks calm right now.", "pt": "Ele parece calmo agora.", "focus_en": "calm", "focus_pt": "calmo", "audio": "2025-12-21-calm-04.mp3" },
+        { "en": "We train calm and focused.", "pt": "Nós treinamos calmos e focados.", "focus_en": "calm", "focus_pt": "calmos", "audio": "2025-12-21-calm-05.mp3" },
+        { "en": "I am calm on the phone.", "pt": "Eu sou calmo no telefone.", "focus_en": "calm", "focus_pt": "calmo", "audio": "2025-12-21-calm-06.mp3" },
+        { "en": "Are you calm when you speak English?", "pt": "Você fica calmo quando fala inglês?", "focus_en": "calm", "focus_pt": "calmo", "audio": "2025-12-21-calm-07.mp3" },
+        { "en": "Is she calm at work?", "pt": "Ela é calma no trabalho?", "focus_en": "calm", "focus_pt": "calma", "audio": "2025-12-21-calm-08.mp3" },
+        { "en": "Why are you calm now?", "pt": "Por que você está calmo agora?", "focus_en": "calm", "focus_pt": "calmo", "audio": "2025-12-21-calm-09.mp3" },
+        { "en": "I stay calm, but I act.", "pt": "Eu fico calmo, mas eu ajo.", "focus_en": "calm", "focus_pt": "calmo", "audio": "2025-12-21-calm-10.mp3" }
+      ]
+    },
+    {
+      "date": "2025-12-22",
+      "type": "noun",
+      "topic": "ROUTINE (rotina que cria reflexo)",
+      "items": [
+        { "en": "A routine builds confidence.", "pt": "Uma rotina cria confiança.", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-01.mp3" },
+        { "en": "I need a routine, not hype.", "pt": "Eu preciso de rotina, não de empolgação.", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-02.mp3" },
+        { "en": "This routine is simple.", "pt": "Esta rotina é simples.", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-03.mp3" },
+        { "en": "My routine starts early.", "pt": "Minha rotina começa cedo.", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-04.mp3" },
+        { "en": "His routine is consistent.", "pt": "A rotina dele é consistente.", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-05.mp3" },
+        { "en": "Do you have a routine?", "pt": "Você tem uma rotina?", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-06.mp3" },
+        { "en": "Does she follow the routine?", "pt": "Ela segue a rotina?", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-07.mp3" },
+        { "en": "Why is a routine hard to keep?", "pt": "Por que é difícil manter uma rotina?", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-08.mp3" },
+        { "en": "When do you do your routine?", "pt": "Quando você faz sua rotina?", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-09.mp3" },
+        { "en": "I protect my routine every day.", "pt": "Eu protejo minha rotina todo dia.", "focus_en": "routine", "focus_pt": "rotina", "audio": "2025-12-22-routine-10.mp3" }
+      ]
+    },
+    {
+      "date": "2025-12-23",
+      "type": "adjective",
+      "topic": "CONFIDENT (confiante / sem travar)",
+      "items": [
+        { "en": "I feel confident today.", "pt": "Eu me sinto confiante hoje.", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-01.mp3" },
+        { "en": "I am confident on the phone.", "pt": "Eu sou confiante no telefone.", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-02.mp3" },
+        { "en": "She is confident in English.", "pt": "Ela é confiante em inglês.", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-03.mp3" },
+        { "en": "He looks confident in meetings.", "pt": "Ele parece confiante em reuniões.", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-04.mp3" },
+        { "en": "We stay confident under pressure.", "pt": "Nós permanecemos confiantes sob pressão.", "focus_en": "confident", "focus_pt": "confiantes", "audio": "2025-12-23-confident-05.mp3" },
+        { "en": "I don’t feel confident when I rush.", "pt": "Eu não me sinto confiante quando eu me apresso.", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-06.mp3" },
+        { "en": "Do you feel confident speaking out loud?", "pt": "Você se sente confiante falando em voz alta?", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-07.mp3" },
+        { "en": "Does she feel confident at work?", "pt": "Ela se sente confiante no trabalho?", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-08.mp3" },
+        { "en": "Why do you feel confident now?", "pt": "Por que você se sente confiante agora?", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-09.mp3" },
+        { "en": "I am confident, but I stay humble.", "pt": "Eu sou confiante, mas continuo humilde.", "focus_en": "confident", "focus_pt": "confiante", "audio": "2025-12-23-confident-10.mp3" }
+      ]
+    },
+    {
+      "date": "2025-12-24",
+      "type": "noun",
+      "topic": "COMMITMENT (compromisso real)",
+      "items": [
+        { "en": "I need commitment, not motivation.", "pt": "Eu preciso de compromisso, não de motivação.", "focus_en": "commitment", "focus_pt": "compromisso", "audio": "2025-12-24-commitment-01.mp3" },
+        { "en": "Commitment beats excuses.", "pt": "Compromisso vence desculpas.", "focus_en": "Commitment", "focus_pt": "Compromisso", "audio": "2025-12-24-commitment-02.mp3" },
+        { "en": "This program requires commitment.", "pt": "Este programa exige compromisso.", "focus_en": "commitment", "focus_pt": "compromisso", "audio": "2025-12-24-commitment-03.mp3" },
+        { "en": "I don’t have commitment when I sleep late.", "pt": "Eu não tenho compromisso quando durmo tarde.", "focus_en": "commitment", "focus_pt": "compromisso", "audio": "2025-12-24-commitment-04.mp3" },
+        { "en": "He doesn’t have commitment to practice daily.", "pt": "Ele não tem compromisso de praticar diariamente.", "focus_en": "commitment", "focus_pt": "compromisso", "audio": "2025-12-24-commitment-05.mp3" },
+        { "en": "Do you have commitment to train every day?", "pt": "Você tem compromisso de treinar todo dia?", "focus_en": "commitment", "focus_pt": "compromisso", "audio": "2025-12-24-commitment-06.mp3" },
+        { "en": "Does she have commitment or just excitement?", "pt": "Ela tem compromisso ou só empolgação?", "focus_en": "commitment", "focus_pt": "compromisso", "audio": "2025-12-24-commitment-07.mp3" },
+        { "en": "Why is commitment hard for most people?", "pt": "Por que compromisso é difícil para a maioria?", "focus_en": "commitment", "focus_pt": "compromisso", "audio": "2025-12-24-commitment-08.mp3" },
+        { "en": "When did you decide to commit for real?", "pt": "Quando você decidiu se comprometer de verdade?", "focus_en": "commit", "focus_pt": "comprometer", "audio": "2025-12-24-commitment-09.mp3" },
+        { "en": "I’m committed now. No turning back.", "pt": "Eu estou comprometido agora. Sem voltar atrás.", "focus_en": "committed", "focus_pt": "comprometido", "audio": "2025-12-24-commitment-10.mp3" }
+      ]
+    },
+    {
+      "date": "2025-12-25",
+      "type": "noun",
+      "topic": "CHRISTMAS (uso real no dia a dia)",
+      "items": [
+        { "en": "Christmas is important for my family.", "pt": "O Natal é importante para a minha família.", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-01.mp3" },
+        { "en": "We celebrate Christmas together.", "pt": "Nós comemoramos o Natal juntos.", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-02.mp3" },
+        { "en": "Christmas brings people together.", "pt": "O Natal une as pessoas.", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-03.mp3" },
+        { "en": "I work on Christmas sometimes.", "pt": "Às vezes eu trabalho no Natal.", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-04.mp3" },
+        { "en": "She spends Christmas with her parents.", "pt": "Ela passa o Natal com os pais.", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-05.mp3" },
+        { "en": "Do you like Christmas?", "pt": "Você gosta do Natal?", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-06.mp3" },
+        { "en": "Does he travel on Christmas?", "pt": "Ele viaja no Natal?", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-07.mp3" },
+        { "en": "Why is Christmas special for you?", "pt": "Por que o Natal é especial para você?", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-08.mp3" },
+        { "en": "When do you celebrate Christmas?", "pt": "Quando você comemora o Natal?", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-09.mp3" },
+        { "en": "Christmas is not about gifts, but people.", "pt": "O Natal não é sobre presentes, mas sobre pessoas.", "focus_en": "Christmas", "focus_pt": "Natal", "audio": "2025-12-25-christmas-10.mp3" }
+      ]
+    },
+    {
+      "date": "2025-12-26",
+      "type": "collocation",
+      "topic": "GO TO (destino / direção)",
+      "items": [
+        { "en": "I go to work.", "pt": "Eu vou para o trabalho.", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-01.mp3" },
+        { "en": "She goes to school.", "pt": "Ela vai para a escola.", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-02.mp3" },
+        { "en": "We go to the gym.", "pt": "Nós vamos para a academia.", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-03.mp3" },
+        { "en": "I don't go to the mall.", "pt": "Eu não vou para o shopping.", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-04.mp3" },
+        { "en": "He doesn't go to the bank.", "pt": "Ele não vai para o banco.", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-05.mp3" },
+        { "en": "Do you go to work on Saturdays?", "pt": "Você vai para o trabalho aos sábados?", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-06.mp3" },
+        { "en": "Does she go to the office today?", "pt": "Ela vai para o escritório hoje?", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-07.mp3" },
+        { "en": "Where do you go after work?", "pt": "Para onde você vai depois do trabalho?", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-08.mp3" },
+        { "en": "When do they go to the airport?", "pt": "Quando eles vão para o aeroporto?", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-09.mp3" },
+        { "en": "I’m going to the hospital now.", "pt": "Eu estou indo para o hospital agora.", "focus_en": "to", "focus_pt": "para", "audio": "2025-12-26-to-10.mp3" }
+      ]
+    },
+    {
+      "date": "2025-12-27",
+      "type": "conjunction",
+      "topic": "BUT (contraste real no dia a dia)",
+      "items": [
+        { "en": "I want to speak English fluently, but I freeze.", "pt": "Eu quero falar inglês fluentemente, mas eu travo.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-01.mp3" },
+        { "en": "I’m tired, but I’ll keep going.", "pt": "Eu estou cansado, mas vou continuar.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-02.mp3" },
+        { "en": "I don’t like coffee, but I drink it at work.", "pt": "Eu não gosto de café, mas eu tomo no trabalho..", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-03.mp3" },
+        { "en": "She studied a lot, but she didn’t pass the test.", "pt": "Ela estudou muito, mas não passou na prova.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-04.mp3" },
+        { "en": "I’m not hungry, but I’ll eat anyway.", "pt": "Eu não estou com fome, mas vou comer mesmo assim.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-05.mp3" },
+        { "en": "We are busy, but we train.", "pt": "Nós estamos ocupados, mas nós treinamos.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-06.mp3" },
+        { "en": "He wants to speak English, but he avoids practice.", "pt": "Ele quer falar inglês, mas evita praticar.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-07.mp3" },
+        { "en": "It’s hard, but it works.", "pt": "É difícil, mas funciona.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-08.mp3" },
+        { "en": "We were late, but the class hadn’t started yet.", "pt": "We were late, but the class hadn’t started yet.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-09.mp3" },
+        { "en": "I understand the idea, but I disagree.", "pt": "Eu entendo a ideia, mas discordo.", "focus_en": "but", "focus_pt": "mas", "audio": "2025-12-27-but-10.mp3" }
+      ]
+    },
+	 {
+  "date": "2025-12-28",
+  "type": "expression",
+  "topic": "FROM NOW ON (a partir de agora)",
+  "items": [
+    {
+      "en": "From now on, I’ll study English every day.",
+      "pt": "A partir de agora, eu vou estudar inglês todos os dias.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-01.mp3"
+    },
+    {
+      "en": "From now on, I’ll wake up earlier.",
+      "pt": "A partir de agora, eu vou acordar mais cedo.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-02.mp3"
+    },
+    {
+      "en": "From now on, I won’t skip practice.",
+      "pt": "A partir de agora, eu não vou pular a prática.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-03.mp3"
+    },
+    {
+      "en": "From now on, I’ll speak English at work.",
+      "pt": "A partir de agora, eu vou falar inglês no trabalho.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-04.mp3"
+    },
+    {
+      "en": "From now on, I’ll focus on the basics.",
+      "pt": "A partir de agora, eu vou focar no básico.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-05.mp3"
+    },
+    {
+      "en": "From now on, I won’t make excuses.",
+      "pt": "A partir de agora, eu não vou dar desculpas.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-06.mp3"
+    },
+    {
+      "en": "From now on, I’ll take responsibility.",
+      "pt": "A partir de agora, eu vou assumir a responsabilidade.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-07.mp3"
+    },
+    {
+      "en": "From now on, I’ll trust the process.",
+      "pt": "A partir de agora, eu vou confiar no processo.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-08.mp3"
+    },
+    {
+      "en": "From now on, I’ll train even when it’s hard.",
+      "pt": "A partir de agora, eu vou treinar mesmo quando for difícil.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-09.mp3"
+    },
+    {
+      "en": "From now on, I’ll finish what I start.",
+      "pt": "A partir de agora, eu vou terminar o que começo.",
+      "focus_en": "From now on",
+      "focus_pt": "A partir de agora",
+      "audio": "2025-12-28-from-now-on-10.mp3"
+    }
+  ]
+},
+
+	  {
+  "date": "2025-12-29",
+  "type": "collocation",
+  "topic": "WAIT FOR (esperar por)",
+  "items": [
+    {
+      "en": "I’ll wait for you outside.",
+      "pt": "Eu vou esperar por você lá fora.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-01.mp3"
+    },
+    {
+      "en": "She’ll wait for the call.",
+      "pt": "Ela vai esperar pela ligação.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-02.mp3"
+    },
+    {
+      "en": "We’ll wait for the results.",
+      "pt": "Nós vamos esperar pelos resultados.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-03.mp3"
+    },
+    {
+      "en": "I won’t wait for excuses.",
+      "pt": "Eu não vou esperar por desculpas.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-04.mp3"
+    },
+    {
+      "en": "He’ll wait for the right moment.",
+      "pt": "Ele vai esperar pelo momento certo.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-05.mp3"
+    },
+    {
+      "en": "I’ll wait for your answer.",
+      "pt": "Eu vou esperar pela sua resposta.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-06.mp3"
+    },
+    {
+      "en": "They won’t wait for permission.",
+      "pt": "Eles não vão esperar por permissão.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-07.mp3"
+    },
+    {
+      "en": "I’ll wait for things to improve.",
+      "pt": "Eu vou esperar as coisas melhorarem.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-08.mp3"
+    },
+    {
+      "en": "She won’t wait for help.",
+      "pt": "Ela não vai esperar por ajuda.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-09.mp3"
+    },
+    {
+      "en": "I’ll wait for the right time to act.",
+      "pt": "Eu vou esperar pelo momento certo para agir.",
+      "focus_en": "wait for",
+      "focus_pt": "esperar por",
+      "audio": "2025-12-29-wait-for-10.mp3"
+    }
+  ]
+}
+
+
+  ]
+}

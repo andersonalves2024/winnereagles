@@ -1,0 +1,891 @@
+/* =========================================================
+   WINNER EAGLES — style.css (LIMPO / SEM DUPLICAÇÃO)
+   Regra: BADGE e HIGHLIGHT usam a MESMA cor (variáveis)
+  ========================================================= */
+
+/* =========================
+   THEME / BASE
+========================= */
+:root{
+  --bg:#0b0f14;
+  --bg2:#0f1520;
+
+  --card: rgba(255,255,255,.05);
+  --stroke: rgba(255,255,255,.10);
+
+  --text:#e5e7eb;
+  --muted:#a8b0bb;
+  --muted2:#8b95a3;
+
+  --gold:#f7c40f;
+  --gold2:#ffdf6a;
+
+  --shadow: 0 18px 45px rgba(0,0,0,.45);
+  --radius: 22px;
+
+  /* ===== CORES PADRÃO (badge + highlight) ===== */
+  --c-prep: #f7c40f;   /* preposition */
+  --c-conj: #a855f7;   /* conjunction */
+  --c-pron: #fb923c;   /* pronoun/subject */
+  --c-obj:  #38bdf8;   /* object */
+  --c-verb: #1d4ed8;   /* main verb */
+  --c-be:   #22c55e;   /* be */
+  --c-adv:  #34d399;   /* adverb */
+  --c-art:  #94a3b8;   /* article */
+
+  /* Ajuste específico que você pediu */
+  --we-noun: #7dd3fc;  /* noun (azul vivo) */
+  --we-adj:  #f9a8d4;  /* adjective (rosa vivo) */
+
+  /* Expressão / chunk */
+  --c-expression: #0ea5a4; /* teal */
+}
+
+*{ box-sizing:border-box; }
+html, body{ height:100%; }
+
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background:
+    radial-gradient(1200px 700px at 20% -10%, rgba(247,196,15,.14), transparent 55%),
+    radial-gradient(900px 600px at 110% 10%, rgba(37,99,235,.16), transparent 55%),
+    var(--bg);
+  color: var(--text);
+  line-height:1.55;
+}
+
+img{ max-width:100%; display:block; }
+a{ color: inherit; }
+
+.container{
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.container.narrow{ max-width: 860px; }
+
+h1,h2,h3{
+  margin: 0 0 12px;
+  line-height: 1.12;
+  letter-spacing: -0.3px;
+}
+h1{ font-size: clamp(28px, 4.2vw, 46px); }
+h2{ font-size: clamp(22px, 3.2vw, 34px); }
+h3{ font-size: 18px; }
+
+p{ margin: 0 0 12px; color: var(--muted); }
+
+.muted{ color: var(--muted2); }
+.gold{ color: var(--gold2); }
+
+.tm{
+  font-size: 0.6em;
+  vertical-align: super;
+  margin-left: 2px;
+  letter-spacing: 0;
+}
+
+/* =========================
+   HEADER (PADRÃO ÚNICO)
+========================= */
+.site-header{
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(180deg, rgba(0,0,0,.72), rgba(0,0,0,.48));
+  border-bottom: 1px solid rgba(255,255,255,.08);
+  backdrop-filter: blur(10px);
+}
+
+.header-inner{
+  height: 74px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 14px;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap: 10px;
+  text-decoration:none;
+  font-weight: 900;
+  letter-spacing: .2px;
+}
+.logo img{
+  height: 38px;
+  width: auto;
+}
+
+/* NAV */
+.main-nav{
+  display:flex;
+  align-items:center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.main-nav a{
+  text-decoration:none;
+  color: var(--muted2);
+  font-weight: 800;
+  font-size: 14px;
+  padding: 8px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"]{
+  color: var(--gold);
+  background: rgba(247,196,15,.10);
+}
+
+/* Dropdown Cursos */
+.dropdown{ position: relative; }
+
+.dropdown-toggle{
+  font: inherit;
+  cursor: pointer;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+
+  padding: 8px 12px;
+  border-radius: 999px;
+
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.10);
+  color: var(--text);
+  font-weight: 900;
+}
+
+.dropdown-toggle:hover{
+  background: rgba(247,196,15,.10);
+  border-color: rgba(247,196,15,.25);
+}
+
+.dropdown-menu{
+  position:absolute;
+  right:0;
+  top: calc(100% + 10px);
+  min-width: 280px;
+
+  background: linear-gradient(180deg, rgba(0,0,0,.92), rgba(0,0,0,.76));
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+
+  padding: 12px;
+  display:none;
+  z-index: 2000;
+}
+
+.dropdown[data-open="true"] .dropdown-menu{ display:block; }
+
+/* hover no desktop (corrigido: era .dropdown-menua) */
+@media (hover:hover){
+  .dropdown:hover .dropdown-menu{ display:block; }
+}
+
+.dropdown-btn{
+  display:block;
+  padding: 12px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.08);
+  background: rgba(255,255,255,.03);
+  text-decoration:none;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+.dropdown-btn:hover{
+  border-color: rgba(247,196,15,.35);
+  background: rgba(247,196,15,.08);
+}
+.dropdown-btn:last-child{ margin-bottom:0; }
+
+/* =========================
+   BOTÕES (base)
+========================= */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 900;
+  text-decoration:none;
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.04);
+  color: var(--text);
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease;
+}
+.btn:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px rgba(0,0,0,.35);
+}
+
+/* Primary padrão do site (ouro) */
+.btn-primary{
+  background: linear-gradient(135deg, rgba(247,196,15,.95), rgba(255,223,106,.95));
+  color: #0b0b0b;
+  border: 1px solid rgba(247,196,15,.35);
+  box-shadow: 0 0 18px rgba(247,196,15,.18);
+}
+
+.btn-secondary{
+  background: rgba(255,255,255,.06);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,.14);
+}
+.btn-secondary:hover{ background: rgba(255,255,255,.10); }
+
+.btn-large{
+  padding: 13px 22px;
+  font-size: 15px;
+}
+
+/* =========================
+   HERO (HOME)
+========================= */
+.hero{ padding: 34px 0 26px; }
+
+.hero-inner{
+  display:grid;
+  grid-template-columns: 1.2fr .9fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.hero-copy{ padding-top: 6px; }
+
+.hero .lead{
+  font-size: 16px;
+  color: var(--muted);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+.micro{
+  margin-top: 10px;
+  color: var(--muted2);
+  font-size: 12px;
+}
+
+/* vídeo */
+.video-frame{
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(0,0,0,.22);
+  box-shadow: var(--shadow);
+}
+.video-frame iframe{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  border:0;
+}
+
+/* bullets do hero */
+.key-points{
+  margin: 14px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+.key-points li{ margin: 7px 0; }
+
+/* HERO FRAMES */
+.hero-banner-frame{
+  margin-top: 18px;
+  padding: 22px 26px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(0,0,0,.32);
+  box-shadow: 0 18px 45px rgba(0,0,0,.35);
+  max-width: 620px;
+}
+
+.hero-banner-frame .lead{
+  margin-bottom: 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.hero-banner-frame .key-points{
+  margin: 0;
+  padding-left: 18px;
+}
+
+.hero-banner-frame .key-points li{
+  margin: 6px 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.hero-copy-frame{
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(0,0,0,.28);
+  box-shadow: var(--shadow);
+  padding: 24px 26px;
+}
+.hero-copy-frame .lead{
+  margin-bottom: 14px;
+  max-width: 70ch;
+}
+.hero-copy-frame .hero-banner-cta{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0 8px;
+}
+
+.hero-mini-ritual{
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255,255,255,.08);
+}
+.hero-mini-ritual p{
+  margin: 0 0 8px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.hero-mini-ritual p strong{ color: var(--text); }
+
+/* =========================
+   SECTIONS + STEPS + CTA
+========================= */
+.section{ padding: 46px 0; }
+
+.section.dark{
+  background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00));
+  border-top: 1px solid rgba(255,255,255,.06);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+.section .narrow p{
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.steps{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.step{
+  padding: 18px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.04);
+  box-shadow: 0 18px 45px rgba(0,0,0,.22);
+}
+
+.step .n{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 16px;
+  min-width: 110px;
+
+  font-weight: 900;
+  font-size: 13px;
+  white-space: nowrap;
+
+  border-radius: 999px;
+  color: #0b0b0b;
+
+  background: linear-gradient(135deg, rgba(247,196,15,.95), rgba(255,223,106,.95));
+  border:1px solid rgba(247,196,15,.35);
+  box-shadow: 0 0 14px rgba(247,196,15,.20);
+
+  margin-bottom: 12px;
+}
+
+.step p{
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.cta{ padding: 54px 0 64px; }
+
+.cta .narrow{
+  padding: 26px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.10);
+  background: rgba(0,0,0,.28);
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.cta p{
+  margin: 10px auto 18px;
+  max-width: 60ch;
+}
+
+/* =========================
+   CARDS (BLOG/HOME)
+========================= */
+.card{
+  background: rgba(0,0,0,.28);
+  border: 1px solid rgba(255,255,255,.10);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: 0 14px 36px rgba(0,0,0,.22);
+}
+.card + .card{ margin-top: 14px; }
+
+.card.highlight{
+  border-color: rgba(247,196,15,.35);
+  box-shadow: 0 18px 45px rgba(0,0,0,.35);
+}
+
+.card-kicker{
+  font-size: 12px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold2);
+  margin-bottom: 6px;
+}
+
+/* grid padrão da home (2 colunas) */
+.home-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items:start;
+}
+.home-col h2{ margin-bottom: 12px; }
+
+/* FRAME DE CONTEÚDO (home) */
+.content-frame{
+  padding: 28px 32px;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(0,0,0,.28);
+  box-shadow: var(--shadow);
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.content-frame h2{ margin-bottom: 6px; }
+.content-frame p{
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+/* =========================
+   PÁGINAS INTERNAS (Blog/Workout)
+========================= */
+.page-hero{ padding: 32px 0 18px; }
+.page-title{ margin: 0 0 8px; }
+.page-subtitle{
+  margin: 0;
+  color: var(--muted);
+  max-width: 70ch;
+}
+
+/* =========================
+   WORKOUT (layout + arquivos + controles)
+========================= */
+.workout-controls{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items:center;
+  margin: 16px 0 18px;
+}
+
+.search, .select{
+  height: 44px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.16);
+  background: rgba(0,0,0,.35);
+  color: rgba(255,255,255,.92);
+  padding: 0 14px;
+  outline: none;
+  font-weight: 700;
+}
+
+.search{ min-width: 260px; flex: 1 1 260px; }
+.select{ min-width: 180px; flex: 0 0 190px; }
+
+/* Botão do workout (AZUL, como você queria) */
+.workout-controls .btn.btn-primary{
+  background: linear-gradient(135deg, rgba(37,99,235,.95), rgba(59,130,246,.95));
+  border: 1px solid rgba(59,130,246,.35);
+  box-shadow: 0 0 18px rgba(59,130,246,.20);
+  color: #ffffff;
+}
+.workout-controls .btn.btn-primary:hover{
+  transform: translateY(-1px);
+  box-shadow: 0 16px 40px rgba(0,0,0,.35);
+}
+
+.workout-layout{
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: 16px;
+  align-items: start;
+  padding-bottom: 40px;
+}
+
+/* Card do treino */
+.workout-today{
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(0,0,0,.38);
+  box-shadow: var(--shadow);
+}
+
+/* Cabeçalho do treino */
+.workout-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(255,255,255,.10);
+
+  color: rgba(255,255,255,.70);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.workout-date{
+  color: rgba(255,255,255,.75);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* Tópico */
+.workout-topic{
+  padding: 14px 16px 6px;
+  margin: 0;
+  font-size: 18px;
+  color: rgba(255,255,255,.92);
+}
+
+/* Lista de drills */
+.drill-list{ padding: 8px 16px 16px; }
+
+.drill-item{
+  padding: 14px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.05);
+  margin-bottom: 12px;
+}
+.drill-item:last-child{ margin-bottom: 0; }
+
+.drill-item .en{
+  margin: 0 0 8px;
+  color: rgba(255,255,255,.92);
+  font-size: 16px;
+  font-weight: 900;
+}
+.drill-item .pt{
+  margin: 0 0 10px;
+  color: rgba(255,255,255,.78);
+  font-size: 14px;
+  line-height: 1.65;
+  font-weight: 600;
+}
+
+.drill-audio{
+  width: 100%;
+  margin-top: 6px;
+  opacity: .98;
+}
+
+/* ===== ARQUIVOS (sidebar direita) ===== */
+.workout-archive{
+  position: sticky;
+  top: 92px;
+  max-height: calc(100vh - 120px);
+  overflow: auto;
+
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(0,0,0,.38);
+  box-shadow: var(--shadow);
+  padding: 16px;
+}
+
+.archive-title{
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+.archive-subtitle{
+  margin: 0 0 14px;
+  color: var(--muted2);
+  font-size: 13px;
+}
+
+.archive-list{
+  display:flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.archive-item{
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+
+  padding: 12px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,.14);
+  background: rgba(255,255,255,.06);
+  box-shadow: 0 14px 32px rgba(0,0,0,.24);
+
+  color: rgba(255,255,255,.90);
+  transition: transform .12s ease, background .12s ease, border-color .12s ease;
+}
+
+.archive-item:hover{
+  transform: translateY(-1px);
+  background: rgba(255,255,255,.08);
+  border-color: rgba(255,255,255,.22);
+}
+
+.archive-item.active{
+  border-color: rgba(247,196,15,.40);
+  box-shadow: 0 0 0 2px rgba(247,196,15,.10);
+}
+
+.archive-top{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.archive-date{
+  color: rgba(255,255,255,.70);
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.archive-topic{
+  margin: 0;
+  color: rgba(255,255,255,.88);
+  font-weight: 800;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+/* BADGES (treino + arquivo) */
+.workout-tag,
+.archive-tag{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+
+  padding: 8px 12px;
+  border-radius: 999px;
+
+  font-weight: 900;
+  font-size: 12px;
+  letter-spacing: .4px;
+  text-transform: uppercase;
+
+  color: #0b0b0b;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.18);
+}
+
+/* =========================
+   BADGE COLORS (tag-*)
+   Mesma cor no HIGHLIGHT (hl-*)
+========================= */
+.tag-preposition { background: var(--c-prep) !important; border-color: color-mix(in srgb, var(--c-prep) 55%, transparent) !important; color:#0b0b0b !important; }
+.tag-conjunction { background: var(--c-conj) !important; border-color: color-mix(in srgb, var(--c-conj) 55%, transparent) !important; color:#0b0b0b !important; }
+.tag-pronoun     { background: var(--c-pron) !important; border-color: color-mix(in srgb, var(--c-pron) 55%, transparent) !important; color:#0b0b0b !important; }
+.tag-verb        { background: var(--c-verb) !important; border-color: color-mix(in srgb, var(--c-verb) 55%, transparent) !important; color:#ffffff !important; }
+.tag-verb-be     { background: var(--c-be)   !important; border-color: color-mix(in srgb, var(--c-be)   55%, transparent) !important; color:#0b0b0b !important; }
+.tag-adverb      { background: var(--c-adv)  !important; border-color: color-mix(in srgb, var(--c-adv)  55%, transparent) !important; color:#0b0b0b !important; }
+.tag-article     { background: var(--c-art)  !important; border-color: color-mix(in srgb, var(--c-art)  55%, transparent) !important; color:#0b0b0b !important; }
+
+/* Noun/Adjective especiais do Winner Eagles */
+.tag-noun        { background: var(--we-noun) !important; border-color: color-mix(in srgb, var(--we-noun) 55%, transparent) !important; color:#0b0b0b !important; }
+.tag-adjective   { background: var(--we-adj)  !important; border-color: color-mix(in srgb, var(--we-adj)  55%, transparent) !important; color:#0b0b0b !important; }
+
+/* Expression/Chunk */
+.tag-expression  { background: var(--c-expression) !important; border-color: color-mix(in srgb, var(--c-expression) 55%, transparent) !important; color:#0b0b0b !important; }
+
+/* =========================
+   HIGHLIGHTS (hl-*)
+========================= */
+.hl{
+  font-weight: 900;
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+/* Highlights por classe */
+.hl-preposition { color: var(--c-prep) !important; text-decoration-color: var(--c-prep) !important; }
+.hl-conjunction { color: var(--c-conj) !important; text-decoration-color: var(--c-conj) !important; }
+.hl-pronoun,
+.hl-subject     { color: var(--c-pron) !important; text-decoration-color: var(--c-pron) !important; }
+.hl-object      { color: var(--c-obj)  !important; text-decoration-color: var(--c-obj)  !important; }
+
+.hl-verb,
+.hl-verb-main   { color: var(--c-verb) !important; text-decoration-color: var(--c-verb) !important; }
+.hl-verb-be,
+.hl-be          { color: var(--c-be)   !important; text-decoration-color: var(--c-be)   !important; }
+
+.hl-adverb      { color: var(--c-adv)  !important; text-decoration-color: var(--c-adv)  !important; }
+.hl-article     { color: var(--c-art)  !important; text-decoration-color: var(--c-art)  !important; }
+
+/* Noun/Adj Winner Eagles */
+.hl-noun        { color: var(--we-noun) !important; text-decoration-color: var(--we-noun) !important; }
+.hl-adjective,
+.hl-adj         { color: var(--we-adj)  !important; text-decoration-color: var(--we-adj)  !important; }
+
+/* Expression/Chunk */
+.hl-expression  { color: var(--c-expression) !important; text-decoration-color: var(--c-expression) !important; }
+
+/* =========================
+   SOCIAL
+========================= */
+.social-links{
+  padding: 54px 0 36px;
+  border-top: 1px solid rgba(255,255,255,.08);
+  background: linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.05));
+}
+
+.social-links h2{
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.social-buttons{
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.social-btn{
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  border-radius: 999px;
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.05);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.social-btn:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 14px 36px rgba(0,0,0,.35);
+}
+
+.social-btn img{
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.social-btn.youtube{ background:#ff0000; color:#fff; }
+.social-btn.instagram{ background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045); color:#fff; }
+.social-btn.whatsapp{ background:#25d366; color:#0b0b0b; }
+
+/* =========================
+   FOOTER
+========================= */
+.site-footer{
+  border-top: 1px solid rgba(255,255,255,.08);
+  padding: 26px 0;
+  color: var(--muted2);
+  text-align:center;
+}
+
+/* =========================
+   RESPONSIVO
+========================= */
+@media (max-width: 980px){
+  .hero-inner{ grid-template-columns: 1fr; }
+
+  .header-inner{
+    height: auto;
+    padding: 12px 0;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .logo{ flex: 1 1 auto; }
+
+  .main-nav{
+    width: 100%;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding-bottom: 6px;
+  }
+
+  .steps{ grid-template-columns: 1fr; }
+  .home-grid{ grid-template-columns: 1fr; }
+
+  .workout-layout{ grid-template-columns: 1fr; }
+  .workout-archive{
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 640px){
+  .content-frame{ padding: 22px 20px; }
+}
+
+/* ================================
+   COLLOCATION — cor exclusiva
+================================ */
+
+/* Variável central */
+:root{
+  --c-collocation: #f59e0b; /* âmbar / laranja queimado */
+}
+
+/* ===== BOTÃO / BADGE ===== */
+.tag-collocation,
+.archive-tag.tag-collocation,
+.workout-tag.tag-collocation{
+  background: var(--c-collocation);
+  color: #0b0b0b;
+  border: 1px solid rgba(245,158,11,.45);
+  font-weight: 900;
+}
+
+/* ===== TEXTO EM FOCO (frases) ===== */
+.hl-collocation{
+  color: var(--c-collocation);
+  text-decoration-color: var(--c-collocation);
+  font-weight: 900;
+}
+

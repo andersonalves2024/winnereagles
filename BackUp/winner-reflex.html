@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Eagle Reflex Prepositions <sup>TM</sup> | Automatize as preposições no inglês</title>
+  <meta name="description" content="Eagle Reflex Prepositions TM: repetição guiada + drills para automatizar preposições e falar sem travar." />
+
+  <meta property="og:title" content="Eagle Reflex Prepositions TM">
+  <meta property="og:description" content="Automatize as preposições com drills guiados e repetição inteligente.">
+  <meta property="og:image" content="https://SEU-DOMINIO.com/assets/og-image.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+
+  <link rel="icon" href="assets/favicon.png">
+	<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/eagle-reflex.css">
+
+
+  <style>
+    :root{
+      --bg:#070707;
+      --bg2:#0d0d0d;
+      --card:#0f0f10;
+      --stroke:rgba(255,255,255,.10);
+      --text:#f5f5f5;
+      --muted:rgba(255,255,255,.72);
+      --muted2:rgba(255,255,255,.55);
+      --gold:#f7c40f;   /* amarelo/dourado */
+      --gold2:#ffdf6a;
+      --shadow: 0 18px 50px rgba(0,0,0,.55);
+      --radius:22px;
+      --max:1100px;
+    }
+
+    *{ box-sizing:border-box; }
+    html,body{ margin:0; padding:0; background:var(--bg); color:var(--text); font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    a{ color:inherit; text-decoration:none; }
+    img{ max-width:100%; display:block; }
+
+    /* subtle background texture + watermark */
+    body:before{
+      content:"";
+      position:fixed; inset:0;
+      background:
+        radial-gradient(1200px 600px at 10% 0%, rgba(247,196,15,.14), transparent 55%),
+        radial-gradient(900px 500px at 90% 10%, rgba(247,196,15,.10), transparent 55%),
+        linear-gradient(180deg, rgba(255,255,255,.04), transparent 30%),
+        repeating-linear-gradient(135deg, rgba(255,255,255,.03) 0 1px, transparent 1px 14px);
+      pointer-events:none;
+      opacity:.95;
+      z-index:-2;
+    }
+
+    /* Marca d'água removida */
+
+    .wrap{ max-width:var(--max); margin:0 auto; padding: 0 20px; }
+
+    /* Top bar */
+    .topbar{
+      position:sticky; top:0;
+      backdrop-filter: blur(10px);
+      background: rgba(7,7,7,.72);
+      border-bottom: 1px solid var(--stroke);
+      z-index:10;
+    }
+    .topbar .inner{
+      display:flex; align-items:center; justify-content:space-between;
+      padding: 14px 0;
+      gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 220px;
+    }
+    .brand .logo{
+      width:44px; height:44px; border-radius:14px;
+      background: linear-gradient(135deg, rgba(247,196,15,.35), rgba(255,255,255,.08));
+      border:1px solid rgba(247,196,15,.35);
+      display:grid; place-items:center;
+      overflow:hidden;
+    }
+    .brand .logo img{ width:100%; height:100%; object-fit:cover; }
+    .brand .name{
+      display:flex; flex-direction:column; line-height:1.1;
+    }
+    .brand .name b{ letter-spacing:.3px; }
+    .brand .name span{ color:var(--muted2); font-size:12px; }
+
+    .nav{
+      display:flex; gap:14px; align-items:center;
+      flex-wrap:wrap; justify-content:flex-end;
+    }
+    .nav a{
+      color:var(--muted);
+      font-size:13px;
+      padding: 10px 10px;
+      border-radius: 12px;
+    }
+    .nav a:hover{ background: rgba(255,255,255,.06); color:var(--text); }
+
+    .btn{
+      border: 1px solid rgba(247,196,15,.55);
+      background: linear-gradient(135deg, rgba(247,196,15,.95), rgba(255,223,106,.95));
+      color: #000000;
+      padding: 11px 14px;
+      border-radius: 14px;
+      font-weight: 800;
+      letter-spacing:.3px;
+      box-shadow: 0 12px 30px rgba(247,196,15,.18);
+      cursor:pointer;
+      transition: transform .08s ease;
+      display:inline-flex; align-items:center; gap:10px;
+      white-space:nowrap;
+    }
+    .btn:hover{ transform: translateY(-1px); }
+    .btn:active{ transform: translateY(0px); }
+
+    .btn.outline{
+      background: transparent;
+      color: #ffffff;
+      border:1px solid rgba(255,255,255,.18);
+      box-shadow:none;
+      font-weight:700;
+    }
+    .pill{
+      display:inline-flex; gap:10px; align-items:center;
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .pill i{
+      width:10px; height:10px; border-radius:99px;
+      background: var(--gold);
+      box-shadow: 0 0 0 4px rgba(247,196,15,.12);
+    }
+
+    /* Hero */
+    .hero{
+      padding: 44px 0 10px;
+    }
+    .hero-grid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 26px;
+      align-items: stretch;
+    }
+    @media (max-width: 980px){
+      .hero-grid{ grid-template-columns: 1fr; }
+    }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border: 1px solid var(--stroke);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .hero-left{
+      padding: 30px;
+      position:relative;
+    }
+    .kicker{
+      display:flex; gap:10px; align-items:center; flex-wrap:wrap;
+      margin-bottom: 14px;
+    }
+    h1{
+      margin: 0 0 12px;
+      font-size: clamp(34px, 4.2vw, 54px);
+      letter-spacing: -0.5px;
+      line-height:1.05;
+    }
+    .sub{
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.6;
+      max-width: 60ch;
+    }
+    .bullets{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 18px 0 20px;
+    }
+    @media (max-width: 640px){
+      .bullets{ grid-template-columns: 1fr; }
+    }
+    .b{
+      padding: 12px 12px;
+      border-radius: 16px;
+      background: rgba(0,0,0,.35);
+      border:1px solid rgba(255,255,255,.10);
+      color: var(--muted);
+      display:flex; gap:10px; align-items:flex-start;
+    }
+    .b .dot{
+      width:10px; height:10px; border-radius:99px; background: var(--gold);
+      margin-top:5px;
+      box-shadow: 0 0 0 4px rgba(247,196,15,.12);
+      flex: 0 0 auto;
+    }
+
+    .cta-row{
+      display:flex; gap:12px; flex-wrap:wrap;
+      margin-top: 14px;
+      align-items:center;
+    }
+    .fine{
+      margin-top: 10px;
+      color: var(--muted2);
+      font-size: 12px;
+      line-height:1.55;
+    }
+
+    .hero-right{
+      padding: 18px;
+      display:flex;
+      flex-direction:column;
+      gap: 14px;
+    }
+    .pricebox{
+      padding: 18px;
+      border-radius: 18px;
+      border:1px solid rgba(247,196,15,.25);
+      background: radial-gradient(900px 260px at 0% 0%, rgba(247,196,15,.20), transparent 55%),
+                  rgba(0,0,0,.25);
+    }
+    .pricebox h3{
+      margin:0 0 8px;
+      font-size: 16px;
+      letter-spacing:.2px;
+    }
+    .bigprice{
+      display:flex; align-items:baseline; gap:10px; flex-wrap:wrap;
+    }
+    .bigprice .val{
+      font-size: 38px;
+      font-weight: 900;
+      letter-spacing:-.6px;
+    }
+    .bigprice .note{
+      color: var(--muted2);
+      font-size: 13px;
+    }
+    .mini-rows{
+      margin-top: 10px;
+      display:grid; gap:10px;
+    }
+    .mini{
+      display:flex; justify-content:space-between; gap:10px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .mini b{ color: var(--text); font-weight: 800; }
+
+    .trust{
+      padding: 16px;
+      border-radius: 18px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.04);
+    }
+    .trust h4{ margin:0 0 10px; font-size:14px; color: var(--text); }
+    .trust ul{ margin:0; padding-left: 18px; color: var(--muted); font-size: 13px; line-height:1.6; }
+
+    /* Sections */
+    section{ padding: 34px 0; }
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap;
+      margin-bottom: 14px;
+    }
+    .section-title h2{
+      margin:0;
+      font-size: 24px;
+      letter-spacing: -0.2px;
+    }
+    .section-title p{
+      margin:0;
+      color: var(--muted2);
+      max-width: 70ch;
+      font-size: 13px;
+    }
+
+    .grid3{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 980px){ .grid3{ grid-template-columns: 1fr; } }
+
+    .box{
+      padding: 18px;
+      border-radius: 20px;
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.30);
+    }
+    .box h3{ margin:0 0 8px; font-size: 16px; }
+    .box p{ margin:0; color: var(--muted); line-height:1.6; font-size: 14px; }
+
+    .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      font-size: 12px;
+      color: var(--muted);
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      padding: 8px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .tag .spark{ width:10px; height:10px; border-radius:99px; background: var(--gold); }
+
+    /* Curriculum */
+    .steps{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 980px){ .steps{ grid-template-columns: 1fr; } }
+
+    .step{
+      padding: 18px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(0,0,0,.22));
+    }
+    .step .n{
+      width: 36px; height: 36px;
+      border-radius: 14px;
+      display:grid; place-items:center;
+      background: rgba(247,196,15,.18);
+      border:1px solid rgba(247,196,15,.25);
+      color: var(--gold2);
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+    .step h3{ margin:0 0 8px; font-size: 16px; }
+    .step p{ margin:0; color: var(--muted); line-height:1.6; font-size: 14px; }
+
+    /* Testimonials */
+    .quote{
+      padding: 18px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+    }
+    .quote p{ margin:0 0 10px; color: var(--muted); line-height:1.7; font-size: 14px; }
+    .quote b{ font-size: 13px; }
+
+    /* FAQ */
+    .faq{
+      display:grid; gap:12px;
+    }
+    details{
+      border:1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.28);
+      border-radius: 18px;
+      padding: 14px 14px;
+    }
+    summary{
+      cursor:pointer;
+      font-weight: 800;
+      letter-spacing:.2px;
+    }
+    details p{
+      margin: 10px 0 0;
+      color: var(--muted);
+      line-height:1.65;
+      font-size: 14px;
+    }
+
+    /* Footer CTA */
+    .final{
+      padding: 26px;
+      border-radius: 26px;
+      border:1px solid rgba(247,196,15,.18);
+      background: radial-gradient(1000px 300px at 0% 0%, rgba(247,196,15,.18), transparent 50%),
+                  rgba(0,0,0,.30);
+      display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap;
+    }
+    .final h3{ margin:0; font-size: 18px; }
+    .final p{ margin:6px 0 0; color: var(--muted); font-size: 14px; line-height:1.6; max-width: 70ch; }
+
+    footer{
+      padding: 26px 0 40px;
+      color: var(--muted2);
+      font-size: 12px;
+      line-height:1.7;
+    }
+    .footgrid{
+      display:grid; grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 980px){ .footgrid{ grid-template-columns: 1fr; } }
+    .smalllinks a{ color: var(--muted); margin-right: 12px; }
+    .smalllinks a:hover{ color: var(--text); }
+
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding: 10px 12px;
+      border-radius: 16px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .badge .ico{
+      width: 18px; height: 18px;
+      border-radius: 8px;
+      background: rgba(247,196,15,.22);
+      border:1px solid rgba(247,196,15,.25);
+    }
+
+    .guarantee{
+      display:flex; align-items:center; gap:10px; margin-top:10px;
+    }
+    .guarantee-seal{
+      width:200px; height:200px;
+    }
+
+    /* Acessibilidade */
+    a:focus-visible, button:focus-visible, summary:focus-visible{
+      outline: 2px solid rgba(247,196,15,.85);
+      outline-offset: 3px;
+      border-radius: 12px;
+    }
+
+    @media (prefers-reduced-motion: reduce){
+      *{ scroll-behavior:auto !important; transition:none !important; }
+    }
+
+    /* Responsividade aprimorada */
+    @media (max-width: 1024px){
+      .wrap{ padding: 0 15px; }
+      .hero{ padding: 34px 0 10px; }
+      .hero-grid{ gap: 20px; }
+      .hero-left{ padding: 24px; }
+      .hero-right{ padding: 14px; }
+      section{ padding: 28px 0; }
+      .grid3{ grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .steps{ grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px){
+      :root{ --max:100%; --radius:16px; }
+      .wrap{ padding: 0 10px; }
+      .hero{ padding: 24px 0 8px; }
+      .hero-grid{ grid-template-columns: 1fr; gap: 16px; }
+      .hero-left{ padding: 20px; }
+      .hero-right{ padding: 12px; }
+      .kicker{ margin-bottom: 10px; }
+      h1{ font-size: clamp(28px, 6vw, 44px); }
+      .sub{ font-size: 15px; line-height:1.5; }
+      .bullets{ margin: 14px 0 16px; }
+      .cta-row{ gap:10px; flex-wrap:wrap; }
+      .btn{ padding: 10px 12px; font-size:14px; }
+      .pricebox{ padding: 16px; }
+      .bigprice .val{ font-size: 34px; }
+      .mini-rows{ gap:8px; }
+      .mini{ padding: 8px 10px; font-size: 12px; }
+      .trust{ padding: 14px; }
+      section{ padding: 24px 0; }
+      .section-title{ margin-bottom: 12px; }
+      .section-title h2{ font-size: 22px; }
+      .grid3{ grid-template-columns: 1fr; }
+      .box{ padding: 16px; }
+      .box h3{ font-size: 15px; }
+      .box p{ font-size: 13px; }
+      .step{ padding: 16px; }
+      .step h3{ font-size: 15px; }
+      .step p{ font-size: 13px; }
+      .quote{ padding: 16px; }
+      .quote p{ font-size: 13px; }
+      .faq details{ padding: 12px 12px; }
+      .faq p{ font-size: 13px; }
+      .final{ padding: 20px; gap:14px; flex-direction:column; text-align:center; }
+      .final h3{ font-size: 16px; }
+      .final p{ font-size: 13px; }
+      footer{ padding: 20px 0 30px; }
+      .footgrid{ gap: 10px; }
+      .guarantee{ flex-direction:column; gap:8px; text-align:center; }
+      .guarantee-seal{ width:160px; height:160px; }
+    }
+
+    @media (max-width: 480px){
+      .wrap{ padding: 0 8px; }
+      .hero{ padding: 20px 0 6px; }
+      .hero-left{ padding: 16px; }
+      .hero-right{ padding: 10px; }
+      h1{ font-size: clamp(24px, 8vw, 36px); }
+      .sub{ font-size: 14px; }
+      .bullets{ grid-template-columns: 1fr; gap: 8px; }
+      .b{ padding: 10px 10px; }
+      .btn{ padding: 9px 10px; font-size:13px; }
+      .pricebox{ padding: 14px; }
+      .bigprice .val{ font-size: 30px; }
+      .mini{ padding: 6px 8px; }
+      .trust{ padding: 12px; }
+      section{ padding: 20px 0; }
+      .section-title h2{ font-size: 20px; }
+      .box{ padding: 14px; }
+      .step{ padding: 14px; }
+      .quote{ padding: 14px; }
+      .faq details{ padding: 10px 10px; }
+      .final{ padding: 16px; }
+      footer{ padding: 16px 0 24px; }
+      .guarantee{ gap:6px; }
+      .guarantee-seal{ width:140px; height:140px; }
+    }
+  </style> 
+</head>
+
+<body>
+  <!-- Marca d'água removida -->
+
+  <header class="topbar">
+    <div class="wrap inner">
+      <div class="brand">
+        <div class="logo">
+          <!-- Coloque seu logo aqui: assets/logo-eagle.png -->
+          <img src="assets/logo-eagle.png" alt="Winner Eagles" onerror="this.style.display='none'">
+        </div>
+        <div class="name">
+          <b>Winner Eagles</b>
+          <span>Eagle Reflex Prepositions <sup>TM</sup></span>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="hide-mobile" href="#metodo">Método</a>
+        <a class="hide-mobile" href="#conteudo">Conteúdo</a>
+        <a class="hide-mobile" href="#depoimentos">Resultados</a>
+        <a class="hide-mobile" href="#faq">FAQ</a>
+        <a aria-label="Comprar Eagle Reflex Prepositions" href="https://pay.kiwify.com.br/HHAj4DU?utm_source=landing&utm_medium=cta&utm_campaign=eagle_reflex" class="btn" target="_blank" rel="noopener noreferrer">Quero automatizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="topo">
+      <div class="hero-grid">
+        <div class="card hero-left">
+          <div class="kicker">
+            <span class="pill"><i></i> Drills guiados + repetição inteligente</span>
+            <span class="pill"><i></i> Foco total em preposições</span>
+            <span class="pill"><i></i> Para destravar fala e escrita</span>
+          </div>
+
+          <h1>Use preposições <br> no automático.<br>Sem pensar.<br>Sem travar.</h1>
+          <p class="sub">
+            O <b>Eagle Reflex Prepositions <sup>TM</sup></b> é um treinamento prático para transformar preposições
+            em <b>reflexo</b>. Você para de “montar frase no sofrimento” e começa a falar com
+            estabilidade, clareza e ritmo. E o melhor de tudo automaticamente.
+          </p>
+
+          <div class="bullets">
+            <div class="b"><span class="dot"></span><span><b>Menos erros bobos</b> (in/on/at, to x for, of/from, by/with) em situações reais.</span></div>
+            <div class="b"><span class="dot"></span><span><b>Confiança</b> para telefone, trabalho, sem passar apuros em viagens e atendimento ao público e fornecedores de fora.</span></div>
+            <div class="b"><span class="dot"></span><span><b>Repetição que vira hábito</b>, não “conteúdo que você esquece amanhã”.</span></div>
+            <div class="b"><span class="dot"></span><span><b>Protocolo simples</b>: copiar, repetir, trocar e produzir.</span></div>
+          </div>
+
+          <div class="cta-row">
+            <a aria-label="Comprar Eagle Reflex Prepositions" class="btn" href="https://pay.kiwify.com.br/HHAj4DU?utm_source=landing&utm_medium=cta&utm_campaign=eagle_reflex" target="_blank" rel="noopener noreferrer">Entrar no Eagle Reflex Prepositions <sup>TM</sup></a>
+            <a class="btn outline" href="#metodo">Ver como funciona</a>
+          </div>
+        </div>
+
+        <aside class="card hero-right" id="comprar">
+          <div class="pricebox">
+            <h3>Oferta especial de lançamento</h3>
+            <div class="bigprice">
+              <div class="val">R$ 1.970</div>
+              <div class="note">Pagamento único — Acesso vitalício</div>
+            </div>
+
+            <div class="mini-rows">
+              <div class="mini"><span>Garantia</span><b>7 dias</b></div>
+              <div class="mini"><span>Acesso</span><b>Vitalício</b></div>
+              <div class="mini"><span>Suporte</span><b>Grupo + Teacher Anderson</b></div>
+            </div>
+
+            <div class="cta-row" style="margin-top:14px">
+              <!-- TROQUE o link do botão pela sua página da Kiwify/Hotmart -->
+              <a aria-label="Comprar Eagle Reflex Prepositions" class="btn" href="https://pay.kiwify.com.br/HHAj4DU?utm_source=landing&utm_medium=cta&utm_campaign=eagle_reflex" target="_blank" rel="noopener noreferrer">Curso em desenvolvimento</a>
+              <a class="btn outline" href="#faq">Tirar dúvidas</a>
+            </div>
+
+            <div class="guarantee"><img class="guarantee-seal" src="assets/guarantee-seal.png" alt="Selo de Garantia" onerror="this.style.display='none'" loading="lazy" decoding="async"><p>
+              <b>Garantia incondicional de 7 dias:</b> Se não gostar do treinamento, devolvemos 100% do seu dinheiro, sem perguntas.
+            </p>
+          </div>
+
+          <div class="trust">
+           <div class="tag"><span class="spark"></span> Treino prático, curto e consistente.</div> <p> O foco é automatizar padrões e reduzir pausas.</p>
+            <h4>Você recebe</h4>
+            <ul>
+               <div class="tag"><span class="spark"></span>Mapa de preposições (alto impacto) + exemplos.</div>
+               <div class="tag"><span class="spark"></span>Drills “Eagle Echo” para automatizar padrões.</div>
+               <div class="tag"><span class="spark"></span>Rotina diária curta para consistência.</div>
+               <div class="tag"><span class="spark"></span>Material em PDF.</div><br>
+			   <div class="tag"><span class="spark"></span>+ Vídeos.</div><br>
+			   <div class="tag"><span class="spark"></span>+ Aúdios.</div><br>
+			   <div class="tag"><span class="spark"></span>+ Como estudar.</div><br>
+			   <div class="tag"><span class="spark"></span>+ Como manter uma rotina organizada.</div>
+            </ul>
+          </div>
+
+          <div class="badge">
+            <span class="ico"></span>
+            <span><b>Meta prática:</b> Perca a insegurança com preposições. Pare de travar no inglês por algo tão pequeno e conquiste mais confiança na sua comunicação.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="metodo">
+      <div class="section-title">
+        <h2>O método</h2>
+        <p>Você não precisa de “mais teoria”. Precisa de um <b>loop</b> que o cérebro respeita.</p>
+      </div>
+
+      <div class="grid3">
+        <div class="box">
+          <div class="tag"><span class="spark"></span> Mecanismo</div>
+          <h3>Automatização por repetição e uso com o método natural de aquisição de língua</h3>
+          <p>Você treina padrões de preposição como quem treina movimento: com <b>drills</b>, troca controlada e alta exposição. O objetivo é tirar o peso do raciocínio na hora da fala.</p>
+        </div>
+
+        <div class="box">
+          <div class="tag"><span class="spark"></span> Protocolo</div>
+          <h3>Copy → Repeat → Swap → Produce</h3>
+          <p>Copiar para acertar. Repetir para fixar. Trocar para generalizar. Produzir para virar seu. Sem fantasia, sem atalhos mágicos: <br><b>consistência + direção</b>.</p>
+        </div>
+
+        <div class="box">
+          <div class="tag"><span class="spark"></span> Resultado</div>
+          <h3>Menos travas, mais ritmo</h3>
+          <p>Quando preposição vira reflexo, você ganha fluidez real: menos pausas, menos “I… eh… in… on…”, mais confiança em situações comuns (trabalho, viagem, telefone).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="conteudo">
+      <div class="section-title">
+        <h2>Conteúdo do treinamento</h2> 
+		
+		         <p>Estruturado para ir do caos ao controle: do básico ao uso real, sempre com drills.</p>
+      </div>
+
+		<div class="box">
+		        <div class="step">
+          <div class="n">Módulo 0</div> <h2>— Fundação: rotina, identidade e execução: <br> Como ser alguém que termina o que começa</h2> 
+
+          <h3></h3>
+          <p>Antes de automatizar preposições, você precisa resolver um problema maior: a falta de consistência.
+Neste módulo, você organiza sua rotina de estudo, ajusta expectativas e constrói a base mental necessária para terminar o que começa.
+					<br> Você vai entender:</p>
+			<ul>
+   				 <li>por que depender de motivação falha</li>
+   				 <li>como criar uma rotina curta, realista e repetível</li>
+   				 <li>como estudar mesmo em dias ruins, sem empolgação</li>
+  			</ul>
+					<bt> </bt> <p>
+    O objetivo do Módulo 0 não é “animar você”, mas <b>transformar estudo em hábito</b>.
+    Quando o treino vira rotina, o progresso deixa de ser uma questão de força de vontade e passa a ser consequência.
+  </p>
+
+  <p>
+    Esse módulo garante que, ao entrar nos drills de preposição, você <b>não abandone no meio do caminho</b>.
+  </p>
+        </div>
+			
+      <div class="steps">
+        <div class="step">
+          <div class="n">Módulo 1</div>
+          <h3>Fundação: localização e tempo</h3>
+          <p><b>In / On / At</b> com regras claras + exemplos práticos + drills para fixar (lugar, dia, horário, contexto).</p>
+        </div>
+        <div class="step">
+          <div class="n">Módulo 2</div>
+          <h3>Direção e intenção</h3>
+          <p><b>To / For</b> (movimento, objetivo, propósito, destinatário) + padrões que aparecem toda hora em inglês útil.</p>
+        </div>
+        <div class="step">
+          <div class="n">Módulo 3</div>
+          <h3>Origem, posse e tema</h3>
+          <p><b>Of / From / About</b> com drills de frases completas para parar de errar “de/da/do” no piloto automático.</p>
+        </div>
+        <div class="step">
+          <div class="n">Módulo 4</div>
+          <h3>Meio, companhia e instrumento</h3>
+          <p><b>By / With</b> e os padrões mais comuns: “by car”, “with me”, “with a pen”, “by mistake”…</p>
+        </div>
+        <div class="step">
+          <div class="n">Módulo 5</div>
+          <h3>Preposições em frases reais</h3>
+          <p>Mini diálogos, situações de vida (telefone, trabalho, viagem) e produção guiada. A ideia é usar sem “ficar pensando”.</p>
+        </div>
+        <div class="step">
+          <div class="n">Módulo 6</div>
+          <h3>Rotina e revisão espaçada</h3>
+          <p>Um plano simples (curto) para você repetir sem se perder, com revisão semanal para consolidar sem depender de motivação.</p>
+        </div>
+		   </div>
+        <div class="step">
+          <div class="n">Módulo 7</div>
+          <h3>Direção e intenção</h3>
+          <p><b>To / For</b> (movimento, objetivo, propósito, destinatário) + padrões que aparecem toda hora em inglês útil.</p>
+        </div>
+			 </div>
+        <div class="step">
+          <div class="n">Módulo 8</div>
+          <h3>Direção e intenção</h3>
+          <p><b>To / For</b> (movimento, objetivo, propósito, destinatário) + padrões que aparecem toda hora em inglês útil.</p>
+        </div>
+		 </div>
+        <div class="step">
+          <div class="n">Módulo 9</div>
+          <h3>Direção e intenção</h3>
+          <p><b>To / For</b> (movimento, objetivo, propósito, destinatário) + padrões que aparecem toda hora em inglês útil.</p>
+        </div>
+		 </div>
+        <div class="step">
+          <div class="n">Módulo 10</div>
+          <h3>Direção e intenção</h3>
+          <p><b>To / For</b> (movimento, objetivo, propósito, destinatário) + padrões que aparecem toda hora em inglês útil.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="depoimentos">
+      <div class="section-title">
+        <h2>Resultados</h2>
+        
+      </div>
+
+      <div class="grid3">
+        <div class="quote">
+          <p>“Eu travava no telefone. Depois dos drills, comecei a falar sem ficar montando a frase. Errei menos e ganhei confiança.”</p>
+          <b>Aluno(a) – (cidade/área)</b>
+        </div>
+        <div class="quote">
+          <p>“In/on/at sempre me confundia. Com o método de repetição e troca, ficou automático. Hoje eu só falo.”</p>
+          <b>Aluno(a) – (trabalho/objetivo)</b>
+        </div>
+        <div class="quote">
+          <p>“O melhor foi a rotina curta. Eu realmente consigo manter. Não é curso pra assistir, é treino pra fazer.”</p>
+          <b>Aluno(a) – (perfil)</b>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="section-title">
+        <h2>FAQ</h2>
+        <p>As dúvidas que mais travam a compra, respondidas com clareza.</p>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Isso é pra iniciante?</summary>
+          <p>Sim. Funciona muito bem do básico ao intermediário. O foco é automatizar padrões. Se você já entende gramática, melhor ainda: você acelera porque vai direto pro treino.</p>
+        </details>
+
+        <details>
+          <summary>Quanto tempo por dia?</summary>
+          <p>Curto e consistente. Um bloco de 10–20 minutos já gera resultado quando você repete corretamente. Se fizer mais, progride mais rápido, mas o coração é a consistência.</p>
+        </details>
+
+        <details>
+          <summary>É “promessa de fluência”?</summary>
+          <p>Não. Aqui você compra um processo de automatização. A fluência vem como consequência de prática, exposição e repetição com método.</p>
+        </details>
+
+        <details>
+          <summary>Tem certificado / garantia?</summary>
+          <p>Você pode oferecer certificado e garantia (7 ou 15 dias). Se você me disser a plataforma (Kiwify/Hotmart), eu coloco tudo com texto perfeito e botões prontos.</p>
+        </details>
+
+        <details>
+          <summary>Eu vou receber PDFs no padrão dos seus materiais?</summary>
+          <p>Sim. O design foi pensado para bater com seu estilo (preto + dourado + branco). Você pode manter o mesmo template visual e inserir suas águias como marca d’água.</p>
+        </details>
+      </div>
+    </section>
+
+    <section>
+      <div class="final card">
+        <div>
+          <h3>Pronto para transformar preposições em reflexo?</h3>
+          <p>
+            Você não precisa de mais conteúdo. Precisa de treino guiado e repetição com direção.
+            Entre no <b>Eagle Reflex Prepositions <sup>TM</sup></b> e comece hoje.
+          </p>
+        </div>
+        <div class="cta-row">
+          <a aria-label="Comprar Eagle Reflex Prepositions" class="btn" href="https://pay.kiwify.com.br/HHAj4DU?utm_source=landing&utm_medium=cta&utm_campaign=eagle_reflex" target="_blank" rel="noopener noreferrer">Comece agora</a>
+          <a class="btn outline" href="#topo">Voltar ao topo</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footgrid">
+        <div>
+          Winner Eagles English Course | Eagle Reflex TM | Eagle Reflex - Prepositions TM | Eagle Reflex - Collocations TM | Eagle Reflex - Pronunciation TM | Eagle Reflex - Grammar TM | by Anderson A. de Albuquerque<br>
+          © <span id="year"></span> Todos os direitos reservados.<br><br>
+          <span>
+            Aviso: Este produto é um treinamento educacional. Resultados variam conforme consistência, prática e exposição.
+          </span>
+        </div>
+        <div class="smalllinks">
+          <a href="#">Política de Privacidade</a>
+          <a href="#">Termos de Uso</a>
+          <a href="#">Contato</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Smooth scroll for internal anchors
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener("click", (e) => {
+        const id = a.getAttribute("href");
+        const el = document.querySelector(id);
+        if(!el) return;
+        e.preventDefault();
+        el.scrollIntoView({behavior:"smooth", block:"start"});
+      });
+    });
+  </script>
+</body>
+</html>
+
+
+

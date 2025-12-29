@@ -1,0 +1,79 @@
+{
+  "posts": [
+    {
+      "id": "2025-12-27-um-passo",
+      "date": "2025-12-27",
+      "title": "Um passo depois do outro",
+      "subtitle": "Por que quem vai devagar chega mais longe",
+      "blocks": [
+        { "type": "h1", "text": "Um passo depois do outro" },
+        { "type": "h2", "text": "Por que quem vai devagar chega mais longe" },
+
+        {
+          "type": "p",
+          "text": "Existe uma ideia silenciosa que atravessa culturas, séculos e continentes:\no progresso verdadeiro não é rápido, é contínuo."
+        },
+        { "type": "p", "text": "Não é sobre explosões de motivação.\nÉ sobre não parar." },
+        { "type": "hr" },
+
+        { "type": "h2", "text": "A lição africana: a formiga e a estação seca" },
+        {
+          "type": "p",
+          "text": "Em muitas tradições africanas, a formiga é símbolo de sabedoria prática.\nEla não corre.\nEla não se exibe.\nEla não espera o clima perfeito."
+        },
+        {
+          "type": "p",
+          "text": "Enquanto outros animais descansam durante a estação boa, a formiga carrega grãos todos os dias, sempre do mesmo jeito, sempre no mesmo ritmo."
+        },
+        { "type": "p", "text": "Quando a estação seca chega, não há desespero.\nNão há improviso.\nHá provisão." },
+        { "type": "p", "text": "A formiga nunca “mudou de vida” em um dia.\nEla apenas não parou." },
+        {
+          "type": "p",
+          "text": "Aprender uma língua funciona da mesma forma:\numa frase hoje, outra amanhã, outra depois.\nNada impressionante isoladamente.\nImbatível no longo prazo."
+        },
+        { "type": "hr" },
+
+        { "type": "h2", "text": "A sabedoria asiática: a montanha não se move" },
+        {
+          "type": "quote",
+          "text": "Aquele que move montanhas começa carregando pequenas pedras.",
+          "by": "Provérbio oriental"
+        },
+        { "type": "p", "text": "Na mentalidade asiática tradicional, o tempo não é um inimigo.\nEle é um aliado." },
+        { "type": "p", "text": "Você não precisa sentir que está avançando rápido.\nVocê só precisa não interromper o processo." },
+        { "type": "p", "text": "Quem tenta pular etapas se cansa cedo.\nQuem aceita o ritmo diário atravessa décadas." },
+        {
+          "type": "p",
+          "text": "Estudar inglês não é diferente de aprender caligrafia, artes marciais ou música tradicional:\nprimeiro o básico,\ndepois o básico bem feito,\ndepois o básico repetido mil vezes."
+        },
+        { "type": "hr" },
+
+        { "type": "h2", "text": "O Japão e o poder da repetição invisível" },
+        { "type": "p", "text": "No Japão existe um conceito chamado Kaizen: melhoria contínua, pequena, diária." },
+        { "type": "p", "text": "Mas existe algo ainda mais antigo e mais profundo:\na ideia de treinar mesmo quando ninguém está olhando." },
+        { "type": "p", "text": "O arqueiro japonês não treina para acertar o alvo.\nEle treina para acertar o gesto." },
+        { "type": "p", "text": "O samurai não se preocupa com o combate futuro.\nEle se preocupa com o treino de hoje." },
+        { "type": "p", "text": "Muitos desistem porque querem resultados visíveis rápido.\nOs japoneses treinam sabendo que o invisível vem antes do visível." },
+        { "type": "p", "text": "No inglês, isso significa repetir estruturas simples até que o cérebro pare de pensar e comece a reagir." },
+        { "type": "hr" },
+
+        { "type": "h2", "text": "O erro moderno: parar porque não “sentiu progresso”" },
+        { "type": "p", "text": "A maioria das pessoas não falha por falta de capacidade.\nFalha porque para cedo demais." },
+        { "type": "ul", "items": ["Para quando erra", "Para quando se sente lenta", "Para quando compara o próprio ritmo com o dos outros"] },
+        { "type": "p", "text": "Mas aprender qualquer habilidade real não é uma corrida.\nÉ uma travessia." },
+        { "type": "p", "text": "Quem atravessa não corre.\nCaminha." },
+        { "type": "p", "text": "Devagar.\nSempre.\nAté o fim." },
+        { "type": "p", "text": "Um passo hoje.\nOutro amanhã.\nMesmo passo. Mesmo método. Mesmo ritual." },
+        { "type": "p", "text": "Não é empolgante.\nÉ eficaz." },
+        { "type": "hr" },
+
+        { "type": "h2", "text": "Continuidade: o que sempre funcionou" },
+        { "type": "p", "text": "Aqui no Winner Eagles, o progresso não vem de truques, atalhos ou promessas vazias." },
+        { "type": "p", "text": "Ele vem daquilo que sempre funcionou na história humana: continuidade." },
+        { "type": "p", "text": "Se você não parar, o resultado chega.\nSem exceção." },
+
+        { "type": "callout", "text": "“Não vença o dia. Apenas não pare.”" }
+      ]
+    }
+  ]
+}

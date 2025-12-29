@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Workout Diário | Winner Eagles</title>
+  <meta name="description" content="Workout diário de inglês: drills curtos com áudio para automatizar o inglês.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/script.js" defer></script>
+  <script src="./js/workout.js" defer></script>
+</head>
+
+<body>
+
+  <!-- HEADER (PADRÃO) -->
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        <img src="./assets/logo-eagle.png" alt="Winner Eagles">
+        <span>Winner Eagles</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="blog.html">Blog</a>
+        <a href="workout-diario.html" aria-current="page">Workout diário</a>
+
+        <div class="dropdown" data-dropdown>
+          <button class="dropdown-toggle" type="button" aria-expanded="false">
+            Cursos ▾
+          </button>
+
+          <div class="dropdown-menu">
+            <a class="dropdown-btn" href="./cursos/eagle-reflex/index.html">Eagle Reflex <sup class="tm">TM</sup></a>
+            <a class="dropdown-btn" href="./cursos/eagle-prepositions/index.html">Eagle Prepositions <sup class="tm">TM</sup></a>
+            <a class="dropdown-btn" href="./cursos/eagle-grammar/index.html">Eagle Grammar <sup class="tm">TM</sup></a>
+            <a class="dropdown-btn" href="./cursos/eagle-pronunciation/index.html">Eagle Pronunciation <sup class="tm">TM</sup></a>
+            <a class="dropdown-btn" href="./cursos/eagle-expressions/index.html">Eagle Expressions <sup class="tm">TM</sup></a>
+            <a class="dropdown-btn" href="./cursos/mentoria-grupo/index.html">Mentoria em Grupo</a>
+            <a class="dropdown-btn" href="./cursos/mentoria-individual/index.html">Mentoria Individual</a>
+          </div>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-hero">
+      <h1 class="page-title">Workout diário</h1>
+      <p class="page-subtitle">Drills curtos. Áudio. Repetição. Execução diária.</p>
+    </section>
+
+    <!-- LAYOUT 2 COLUNAS -->
+    <section class="workout-layout">
+
+      <!-- ESQUERDA: treino + controles -->
+      <div class="workout-main">
+
+        <section class="workout-controls">
+          <input
+            type="search"
+            class="search"
+            placeholder="Buscar por: to, for, at, commitment..."
+            aria-label="Buscar treino"
+          >
+
+          <select class="select" aria-label="Filtrar tipo">
+            <option value="all">Todos</option>
+            <option value="preposition">Preposição</option>
+            <option value="word">Palavra</option>
+            <option value="expression">Expressão</option>
+          </select>
+
+          <button class="btn btn-primary">Abrir treino de hoje</button>
+        </section>
+
+        <section class="workout-today cardish">
+
+          <div class="workout-header">
+            <span class="workout-tag">Preposição</span>
+            <span class="workout-date">--/--/----</span>
+          </div>
+
+          <h2 class="workout-topic">Carregando...</h2>
+
+          <!-- A LISTA PRECISA EXISTIR -->
+          <div class="drill-list"></div>
+
+        </section>
+
+        <section class="section">
+          <div class="container narrow">
+            <h2>Como usar o workout diário</h2>
+            <ol>
+              <li>Leia cada frase em voz alta.</li>
+              <li>Repita 2x sem pressa.</li>
+              <li>Troque apenas uma peça por vez.</li>
+              <li>Volte amanhã. Reflexo nasce de repetição.</li>
+            </ol>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- DIREITA: arquivos -->
+      <aside class="workout-archive cardish">
+        <div class="cardish-hd">
+          <h2>Arquivos</h2>
+          <span class="muted-mini">Reveja drills antigos quando quiser.</span>
+        </div>
+
+        <div class="cardish-bd">
+          <div class="archive-list"></div>
+        </div>
+      </aside>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        © <span id="year"></span> Winner Eagles — Todos os direitos reservados |
+        Eagle Reflex<sup>TM</sup> | Eagle Prepositions<sup>TM</sup>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
