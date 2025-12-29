@@ -253,9 +253,9 @@ p{ margin: 0 0 12px; color: var(--muted); }
 ========================= */
 .hero{ padding: 34px 0 26px; }
 
-.hero-inner{
-  display:grid;
-  grid-template-columns: 1.2fr .9fr;
+.hero-layout{
+  display: grid;
+  grid-template-columns: 1.15fr .9fr;
   gap: 22px;
   align-items: start;
 }
@@ -268,8 +268,90 @@ p{ margin: 0 0 12px; color: var(--muted); }
   line-height: 1.75;
   margin-bottom: 16px;
 }
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold2);
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+.pill-row{
+  display:flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 10px 0 4px;
+}
+
+.pill{
+  display:inline-flex;
+  align-items:center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.12);
+  color: var(--text);
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.hero-panel{
+  padding: 24px 26px;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.hero-banner-cta{ margin: 16px 0 10px; }
+
+.hero-mini-ritual{ margin-top: 12px; }
+.hero-mini-ritual h3{ margin: 0 0 8px; font-size: 16px; }
+
+.ritual-list,
+.list-check,
+.list-dash{
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.list-check,
+.list-dash{ list-style: none; padding-left: 0; }
+
+.list-check li,
+.list-dash li{ position: relative; padding-left: 20px; margin: 6px 0; }
+
+.list-check li::before{
+  content: "✔";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--gold2);
+  font-size: 12px;
+}
+
+.list-dash li::before{
+  content: "—";
+  position:absolute;
+  left:0;
+  top:0;
+  color: var(--muted2);
+}
+
 .micro{
-  margin-top: 10px;
+  margin-top: 4px;
   color: var(--muted2);
   font-size: 12px;
 }
@@ -349,18 +431,6 @@ p{ margin: 0 0 12px; color: var(--muted); }
   margin: 14px 0 8px;
 }
 
-.hero-mini-ritual{
-  margin-top: 14px;
-  padding-top: 14px;
-  border-top: 1px solid rgba(255,255,255,.08);
-}
-.hero-mini-ritual p{
-  margin: 0 0 8px;
-  color: var(--muted);
-  line-height: 1.7;
-}
-.hero-mini-ritual p strong{ color: var(--text); }
-
 /* =========================
    SECTIONS + STEPS + CTA
 ========================= */
@@ -370,6 +440,18 @@ p{ margin: 0 0 12px; color: var(--muted); }
   background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00));
   border-top: 1px solid rgba(255,255,255,.06);
   border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+.section-heading{
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+.section-heading p{
+  margin: 6px auto 0;
+  color: var(--muted);
+  max-width: 70ch;
+  line-height: 1.8;
 }
 
 .section .narrow p{
@@ -470,6 +552,19 @@ p{ margin: 0 0 12px; color: var(--muted); }
   align-items:start;
 }
 .home-col h2{ margin-bottom: 12px; }
+
+.info-grid{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 900px){
+  .hero-layout,
+  .home-grid{ grid-template-columns: 1fr; }
+
+  .hero-panel{ order: -1; }
+}
 
 /* FRAME DE CONTEÚDO (home) */
 .content-frame{
